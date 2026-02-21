@@ -8,6 +8,7 @@ import { Portfolio } from "./components/Portfolio";
 import { Testimonials } from "./components/Testimonials";
 import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
+import { WhatsAppButton } from "./components/WhatsAppButton";
 import { Toaster } from "./components/ui/sonner";
 
 const Home = () => {
@@ -21,6 +22,7 @@ const Home = () => {
       <Testimonials />
       <Contact />
       <Footer />
+      <WhatsAppButton />
       <Toaster position="top-right" richColors />
     </div>
   );
