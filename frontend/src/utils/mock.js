@@ -113,7 +113,7 @@ export const testimonialsData = [
 ];
 
 export const contactData = {
-  email: "sudhirjugadar01@gmail.com",
+  email: "sudhir@haarmonyinteriors.com",
   phone: "+91 9975861758",
   address: "1578, Anurag Apt., Shurkrwar Peth, Pune - 411003",
   instagram: "haarmony_interiors",
