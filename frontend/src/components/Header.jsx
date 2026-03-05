@@ -44,13 +44,15 @@ export const Header = () => {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <div 
-            className="flex items-center cursor-pointer"
+            className="flex items-center cursor-pointer group"
             onClick={() => scrollToSection('hero')}
           >
             <img 
               src={logoUrl} 
               alt="Haarmony Interiors" 
-              className="h-12 w-auto object-contain"
+              className={`h-14 w-auto object-contain transition-all duration-300 group-hover:scale-110 ${
+                isScrolled ? '' : 'brightness-0 invert'
+              }`}
             />
           </div>
 
