@@ -5,6 +5,8 @@ import { Input } from './ui/input';
 import { Textarea } from './ui/textarea';
 import { Card, CardContent } from './ui/card';
 import { contactData } from '../utils/mock';
+import { BusinessHours } from './BusinessHours';
+import { WhatsAppActions } from './WhatsAppActions';
 import { toast } from 'sonner';
 
 export const Contact = () => {
@@ -72,6 +74,14 @@ export const Contact = () => {
           </p>
         </div>
 
+        {/* WhatsApp Quick Actions */}
+        <div className="mb-16">
+          <h3 className="text-2xl font-bold text-gray-900 text-center mb-8">
+            Quick Connect on WhatsApp
+          </h3>
+          <WhatsAppActions variant="full" />
+        </div>
+
         <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
           {/* Contact Information */}
           <div className="space-y-8">
@@ -116,6 +126,9 @@ export const Contact = () => {
                 })}
               </div>
             </div>
+
+            {/* Business Hours */}
+            <BusinessHours />
 
             {/* Instagram Section */}
             <Card className="border-0 shadow-lg bg-gradient-to-br from-rose-500 to-pink-500 text-white">

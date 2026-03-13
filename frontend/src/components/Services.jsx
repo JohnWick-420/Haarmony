@@ -1,7 +1,8 @@
 import React from 'react';
 import { Home, Building2, MessageSquare, Sparkles } from 'lucide-react';
 import { Card, CardContent } from './ui/card';
-import { servicesData } from '../utils/mock';
+import { Button } from './ui/button';
+import { servicesData, whatsappMessages, contactData } from '../utils/mock';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const iconMap = {
@@ -11,9 +12,24 @@ const iconMap = {
   Sparkles: Sparkles
 };
 
+const serviceMessages = {
+  1: whatsappMessages.residential,
+  2: whatsappMessages.commercial,
+  3: whatsappMessages.consultation,
+  4: whatsappMessages.general
+};
+
 export const Services = () => {
   const [titleRef, titleVisible] = useScrollAnimation({ threshold: 0.3, once: true });
   const [cardsRef, cardsVisible] = useScrollAnimation({ threshold: 0.1, once: true });
+
+  const handleWhatsAppClick = (serviceId) => {
+    const phoneNumber = contactData.phone.replace(/\s+/g, '');
+    const message = serviceMessages[serviceId] || whatsappMessages.general;
+    const encodedMessage = encodeURIComponent(message);
+    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+    window.open(whatsappUrl, '_blank');
+  };
 
   return (
     <section id="services" className="py-20 bg-white relative overflow-hidden">
@@ -74,9 +90,16 @@ export const Services = () => {
                   <h3 className="text-2xl font-bold text-gray-900 mb-3 group-hover:text-rose-600 transition-colors duration-300">
                     {service.title}
                   </h3>
-                  <p className="text-gray-600 leading-relaxed">
+                  <p className="text-gray-600 leading-relaxed mb-4">
                     {service.description}
                   </p>
+                  <Button
+                    onClick={() => handleWhatsAppClick(service.id)}
+                    className="w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white py-3 rounded-lg shadow-md hover:shadow-lg transition-all duration-300 group"
+                  >
+                    <MessageSquare className="h-4 w-4 mr-2" />
+                    Inquire on WhatsApp
+                  </Button>
                 </CardContent>
               </Card>
             );

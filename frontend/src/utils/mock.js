@@ -121,5 +121,58 @@ export const contactData = {
   website: "https://haarmonyinteriors.com/"
 };
 
+export const businessHours = {
+  weekdays: "Monday - Saturday: 10:00 AM - 7:00 PM",
+  sunday: "Sunday: Closed",
+  note: "Available for consultations by appointment"
+};
+
+export const whatsappMessages = {
+  general: "Hi! I found your interior design services and would like to discuss a project.",
+  residential: "Hi! I'm interested in residential interior design services. Can we discuss my requirements?",
+  commercial: "Hi! I'd like to inquire about commercial interior design for my business space.",
+  consultation: "Hi! I'm interested in booking a design consultation. What are the next steps?",
+  portfolio: "Hi! I saw your portfolio and I'm impressed. I'd like to discuss a similar project for my space."
+};
+
+export const instagramPosts = [
+  {
+    id: 1,
+    image: "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=500&q=80",
+    likes: 245,
+    caption: "Modern minimalist living room design ✨"
+  },
+  {
+    id: 2,
+    image: "https://images.unsplash.com/photo-1615873968403-89e068629265?w=500&q=80",
+    likes: 189,
+    caption: "Elegant bedroom transformation 🛏️"
+  },
+  {
+    id: 3,
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=500&q=80",
+    likes: 312,
+    caption: "Contemporary kitchen design 🍳"
+  },
+  {
+    id: 4,
+    image: "https://images.unsplash.com/photo-1600210492493-0946911123ea?w=500&q=80",
+    likes: 276,
+    caption: "Cozy reading nook inspiration 📚"
+  },
+  {
+    id: 5,
+    image: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=500&q=80",
+    likes: 198,
+    caption: "Luxury bathroom design 🛁"
+  },
+  {
+    id: 6,
+    image: "https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=500&q=80",
+    likes: 234,
+    caption: "Dining area perfection 🍽️"
+  }
+];
+
 export const logoUrl = "https://customer-assets.emergentagent.com/job_creative-spaces-16/artifacts/lv80qa4e_WhatsApp%20Image%202026-03-05%20at%2011.20.44%20PM.jpeg";
 export const videoUrl = "https://customer-assets.emergentagent.com/job_creative-spaces-16/artifacts/enu7dhed_WhatsApp%20Video%202026-02-21%20at%206.37.13%20PM.mp4";
