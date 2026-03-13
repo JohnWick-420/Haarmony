@@ -41,7 +41,7 @@ export const Header = () => {
       }`}
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-24">
           {/* Logo */}
           <div 
             className="flex items-center cursor-pointer group"
@@ -50,7 +50,7 @@ export const Header = () => {
             <img 
               src={logoUrl} 
               alt="Haarmony Interiors" 
-              className={`h-14 w-auto object-contain transition-all duration-300 group-hover:scale-110 ${
+              className={`h-16 sm:h-20 lg:h-24 w-auto object-contain transition-all duration-300 group-hover:scale-110 ${
                 isScrolled ? '' : 'brightness-0 invert'
               }`}
             />

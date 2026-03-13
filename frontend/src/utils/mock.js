@@ -121,5 +121,5 @@ export const contactData = {
   website: "https://haarmonyinteriors.com/"
 };
 
-export const logoUrl = "https://customer-assets.emergentagent.com/job_creative-spaces-16/artifacts/p6n7uors_image.png";
+export const logoUrl = "https://customer-assets.emergentagent.com/job_creative-spaces-16/artifacts/lv80qa4e_WhatsApp%20Image%202026-03-05%20at%2011.20.44%20PM.jpeg";
 export const videoUrl = "https://customer-assets.emergentagent.com/job_creative-spaces-16/artifacts/enu7dhed_WhatsApp%20Video%202026-02-21%20at%206.37.13%20PM.mp4";
