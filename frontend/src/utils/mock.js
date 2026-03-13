@@ -114,7 +114,7 @@ export const testimonialsData = [
 
 export const contactData = {
   email: "sudhir@haarmonyinteriors.com",
-  phone: "+91 9975861758",
+  phone: "+91 9511975166",
   address: "1578, Anurag Apt., Shurkrwar Peth, Pune - 411003",
   instagram: "haarmony_interiors",
   instagramQR: "https://customer-assets.emergentagent.com/job_fc4e4708-07c3-468d-b9fc-785146501e70/artifacts/7selsje6_image.png",
