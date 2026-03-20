@@ -32,7 +32,7 @@ export const Footer = () => {
             <img
               src={logoUrl}
               alt="Haarmony Interiors"
-              className="h-24 sm:h-28 w-auto mb-6 transform hover:scale-105 transition-transform duration-300"
+              className="h-18 sm:h-20 md:h-24 w-auto max-w-[280px] mb-6 transform hover:scale-105 transition-transform duration-300"
             />
             <p className="text-gray-400 mb-6 max-w-md leading-relaxed">
               Transforming spaces into harmonious environments that reflect your style and enhance your lifestyle. Let's create something extraordinary together.

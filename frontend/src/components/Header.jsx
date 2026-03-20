@@ -50,7 +50,7 @@ export const Header = () => {
             <img 
               src={logoUrl} 
               alt="Haarmony Interiors" 
-              className={`h-16 sm:h-20 lg:h-24 w-auto object-contain transition-all duration-300 group-hover:scale-110 ${
+              className={`h-10 sm:h-14 md:h-16 lg:h-20 w-auto max-w-[170px] object-contain transition-all duration-300 group-hover:scale-110 ${
                 isScrolled ? '' : 'brightness-0 invert'
               }`}
             />

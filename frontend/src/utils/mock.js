@@ -117,7 +117,7 @@ export const contactData = {
   phone: "+91 9511975166",
   address: "1578, Anurag Apt., Shurkrwar Peth, Pune - 411003",
   instagram: "haarmony_interiors",
-  instagramQR: "https://customer-assets.emergentagent.com/job_fc4e4708-07c3-468d-b9fc-785146501e70/artifacts/7selsje6_image.png",
+  instagramQR: "https://api.qrserver.com/v1/create-qr-code/?data=https://Instagram.com/haarmony_interiors&size=200x200",
   website: "https://haarmonyinteriors.com/"
 };
 
@@ -318,5 +318,5 @@ export const instagramPosts = [
   }
 ];
 
-export const logoUrl = "https://customer-assets.emergentagent.com/job_creative-spaces-16/artifacts/lv80qa4e_WhatsApp%20Image%202026-03-05%20at%2011.20.44%20PM.jpeg";
-export const videoUrl = "https://customer-assets.emergentagent.com/job_creative-spaces-16/artifacts/enu7dhed_WhatsApp%20Video%202026-02-21%20at%206.37.13%20PM.mp4";
+export const logoUrl = "/logo.svg";
+export const videoUrl = "https://www.w3schools.com/html/mov_bbb.mp4";
