@@ -9,7 +9,7 @@ import { InstagramFeed } from "./components/InstagramFeed";
 import { Testimonials } from "./components/Testimonials";
 import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
-import { WhatsAppButton } from "./components/WhatsAppButton";
+import { WhatsAppChatWidget } from "./components/WhatsAppChatWidget";
 import { Toaster } from "./components/ui/sonner";
 
 const Home = () => {
@@ -24,7 +24,7 @@ const Home = () => {
       <Testimonials />
       <Contact />
       <Footer />
-      <WhatsAppButton />
+      <WhatsAppChatWidget />
       <Toaster position="top-right" richColors />
     </div>
   );
