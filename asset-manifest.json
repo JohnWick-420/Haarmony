@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Haarmony/static/css/main.854732b3.css",
+    "main.js": "/Haarmony/static/js/main.2ffd6bd4.js",
+    "index.html": "/Haarmony/index.html",
+    "main.854732b3.css.map": "/Haarmony/static/css/main.854732b3.css.map",
+    "main.2ffd6bd4.js.map": "/Haarmony/static/js/main.2ffd6bd4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.854732b3.css",
+    "static/js/main.2ffd6bd4.js"
+  ]
+}
