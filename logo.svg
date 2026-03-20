@@ -1,0 +1,10 @@
+<svg width="400" height="160" viewBox="0 0 400 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="160" fill="#000000"/>
+  <g transform="translate(20, 18)">
+    <circle cx="50" cy="50" r="44" stroke="#FFFFFF" stroke-width="6" fill="none"/>
+    <path d="M30 50 L45 30 L60 50 L45 70 Z" fill="#FFFFFF"/>
+    <path d="M93 18 H152 V28 H93 Z" fill="#FFFFFF"/>
+    <text x="0" y="120" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">HAARMONY</text>
+    <text x="0" y="150" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="1">INTERIORS</text>
+  </g>
+</svg>
