@@ -1,10 +1,49 @@
-<svg width="400" height="160" viewBox="0 0 400 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="400" height="160" fill="#000000"/>
-  <g transform="translate(20, 18)">
-    <circle cx="50" cy="50" r="44" stroke="#FFFFFF" stroke-width="6" fill="none"/>
-    <path d="M30 50 L45 30 L60 50 L45 70 Z" fill="#FFFFFF"/>
-    <path d="M93 18 H152 V28 H93 Z" fill="#FFFFFF"/>
-    <text x="0" y="120" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">HAARMONY</text>
-    <text x="0" y="150" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="1">INTERIORS</text>
-  </g>
+<svg width="300" height="400" viewBox="0 0 300 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Stylized H monogram emblem -->
+  <!-- Left vertical bar -->
+  <rect x="95" y="30" width="14" height="120" rx="7" fill="#1a1a1a"/>
+  <!-- Right vertical bar -->
+  <rect x="191" y="30" width="14" height="120" rx="7" fill="#1a1a1a"/>
+  <!-- Center-left vertical bar -->
+  <rect x="122" y="50" width="12" height="100" rx="6" fill="#1a1a1a"/>
+  <!-- Center-right vertical bar -->
+  <rect x="166" y="50" width="12" height="100" rx="6" fill="#1a1a1a"/>
+
+  <!-- Top arch (U shape, opening downward) connecting left and center-left -->
+  <path d="M102 50 Q102 22 128 22 Q154 22 134 50" stroke="#1a1a1a" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <!-- Top arch connecting center-right and right -->
+  <path d="M166 50 Q166 22 192 22 Q218 22 198 50" stroke="#1a1a1a" stroke-width="10" fill="none" stroke-linecap="round"/>
+
+  <!-- Bottom arch (n shape, opening upward) connecting left and center-left -->
+  <path d="M102 130 Q102 158 128 158 Q154 158 134 130" stroke="#1a1a1a" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <!-- Bottom arch connecting center-right and right -->
+  <path d="M166 130 Q166 158 192 158 Q218 158 198 130" stroke="#1a1a1a" stroke-width="10" fill="none" stroke-linecap="round"/>
+
+  <!-- Horizontal crossbar connecting the two center bars at mid-height -->
+  <rect x="134" y="82" width="32" height="16" rx="4" fill="#1a1a1a"/>
+
+  <!-- HAARMONY text -->
+  <text
+    x="150"
+    y="230"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="32"
+    font-weight="700"
+    letter-spacing="8"
+    fill="#1a1a1a"
+  >HAARMONY</text>
+
+  <!-- Decorative line left + INTERIORS + Decorative line right -->
+  <line x1="30" y1="268" x2="88" y2="268" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text
+    x="150"
+    y="272"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="13"
+    letter-spacing="5"
+    fill="#1a1a1a"
+  >INTERIORS</text>
+  <line x1="212" y1="268" x2="270" y2="268" stroke="#1a1a1a" stroke-width="1.5"/>
 </svg>
