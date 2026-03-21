@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/Haarmony/static/css/main.23683d42.css",
-    "main.js": "/Haarmony/static/js/main.fe6db3fb.js",
+    "main.js": "/Haarmony/static/js/main.175b077f.js",
     "index.html": "/Haarmony/index.html",
     "main.23683d42.css.map": "/Haarmony/static/css/main.23683d42.css.map",
-    "main.fe6db3fb.js.map": "/Haarmony/static/js/main.fe6db3fb.js.map"
+    "main.175b077f.js.map": "/Haarmony/static/js/main.175b077f.js.map"
   },
   "entrypoints": [
     "static/css/main.23683d42.css",
-    "static/js/main.fe6db3fb.js"
+    "static/js/main.175b077f.js"
   ]
 }
